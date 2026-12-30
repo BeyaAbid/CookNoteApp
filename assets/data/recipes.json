@@ -1,0 +1,507 @@
+[
+  {
+    "id": "r-001",
+    "title": "Pâtes au thon",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Pâtes",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Thon",
+        "quantity": 1,
+        "unit": "boîte"
+      }
+    ],
+    "steps": [
+      "Cuire les pâtes dans une casserole d’eau salée.",
+      "Égoutter, mélanger au thon émietté et assaisonner."
+    ]
+  },
+  {
+    "id": "r-002",
+    "title": "Riz aux légumes",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Riz",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Carotte",
+        "quantity": 2,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Cuire le riz.",
+      "Couper les carottes et les faire revenir avant de mélanger au riz."
+    ]
+  },
+  {
+    "id": "r-003",
+    "title": "Couscous",
+    "category": "plat",
+    "difficulty": "difficile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Semoule",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Pois chiches",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuire les pois chiches préalablement trempés.",
+      "Hydrater la semoule à la vapeur et servir avec les pois chiches."
+    ]
+  },
+  {
+    "id": "r-004",
+    "title": "Omelette",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Œuf",
+        "quantity": 4,
+        "unit": "pièce"
+      },
+      {
+        "name": "Fromage",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Battre les œufs et ajouter le fromage.",
+      "Verser dans une poêle chaude et cuire jusqu’à ce que les œufs soient pris."
+    ]
+  },
+  {
+    "id": "r-005",
+    "title": "Salade tunisienne",
+    "category": "entrée",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Tomate",
+        "quantity": 2,
+        "unit": "pièce"
+      },
+      {
+        "name": "Concombre",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Laver et couper les légumes en dés.",
+      "Mélanger et assaisonner."
+    ]
+  },
+  {
+    "id": "r-006",
+    "title": "Bruschetta",
+    "category": "entrée",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Pain",
+        "quantity": 4,
+        "unit": "tranche"
+      },
+      {
+        "name": "Tomate",
+        "quantity": 2,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Griller les tranches de pain.",
+      "Couper les tomates et les déposer sur le pain."
+    ]
+  },
+  {
+    "id": "r-007",
+    "title": "Houmous",
+    "category": "entrée",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Pois chiches",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Cuire les pois chiches jusqu’à tendreté.",
+      "Mixer avec le jus de citron et un peu d’eau."
+    ]
+  },
+  {
+    "id": "r-008",
+    "title": "Salade de carottes",
+    "category": "entrée",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Carotte",
+        "quantity": 3,
+        "unit": "pièce"
+      },
+      {
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Éplucher et râper les carottes.",
+      "Ajouter le jus de citron et mélanger."
+    ]
+  },
+  {
+    "id": "r-009",
+    "title": "Crêpes",
+    "category": "dessert",
+    "difficulty": "moyen",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Farine",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Lait",
+        "quantity": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "Œuf",
+        "quantity": 2,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Fouetter farine, œufs et lait.",
+      "Cuire une louche de pâte à la fois dans une poêle."
+    ]
+  },
+  {
+    "id": "r-010",
+    "title": "Compote",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Pomme",
+        "quantity": 4,
+        "unit": "pièce"
+      },
+      {
+        "name": "Eau",
+        "quantity": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Éplucher et couper les pommes.",
+      "Cuire avec l’eau à feu doux puis écraser."
+    ]
+  },
+  {
+    "id": "r-011",
+    "title": "Riz au lait",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Riz",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Lait",
+        "quantity": 500,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Rincer le riz.",
+      "Cuire doucement dans le lait en remuant jusqu’à tendreté."
+    ]
+  },
+  {
+    "id": "r-012",
+    "title": "Banane chocolat",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Banane",
+        "quantity": 2,
+        "unit": "pièce"
+      },
+      {
+        "name": "Chocolat",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Couper les bananes.",
+      "Faire fondre le chocolat au bain-marie et napper."
+    ]
+  },
+  {
+    "id": "r-013",
+    "title": "Soupe lentilles",
+    "category": "soupe",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Lentilles",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Carotte",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Rincer les lentilles et couper la carotte.",
+      "Couvrir d’eau et mijoter jusqu’à tendreté."
+    ]
+  },
+  {
+    "id": "r-014",
+    "title": "Soupe tomate",
+    "category": "soupe",
+    "difficulty": "facile",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Tomate",
+        "quantity": 4,
+        "unit": "pièce"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Couper les tomates et l’oignon.",
+      "Faire mijoter avec de l’eau puis mixer."
+    ]
+  },
+  {
+    "id": "r-015",
+    "title": "Chorba",
+    "category": "soupe",
+    "difficulty": "moyen",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Frik",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate",
+        "quantity": 2,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Rincer le frik et couper les tomates.",
+      "Mijoter avec de l’eau jusqu’à cuisson du frik."
+    ]
+  },
+  {
+    "id": "r-016",
+    "title": "Velouté courgette",
+    "category": "soupe",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Courgette",
+        "quantity": 3,
+        "unit": "pièce"
+      },
+      {
+        "name": "Pomme de terre",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Couper les courgettes et la pomme de terre.",
+      "Cuire à l’eau puis mixer."
+    ]
+  },
+  {
+    "id": "r-017",
+    "title": "Tartine fromage",
+    "category": "snack",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Pain",
+        "quantity": 4,
+        "unit": "tranche"
+      },
+      {
+        "name": "Fromage",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Déposer le fromage sur les tranches de pain.",
+      "Faire griller jusqu’à ce que le fromage fonde."
+    ]
+  },
+  {
+    "id": "r-018",
+    "title": "Sandwich thon",
+    "category": "snack",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Pain",
+        "quantity": 2,
+        "unit": "pièce"
+      },
+      {
+        "name": "Thon",
+        "quantity": 1,
+        "unit": "boîte"
+      }
+    ],
+    "steps": [
+      "Égoutter le thon.",
+      "Garnir le pain avec le thon et assaisonner."
+    ]
+  },
+  {
+    "id": "r-019",
+    "title": "Yaourt fruits",
+    "category": "snack",
+    "difficulty": "facile",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Yaourt",
+        "quantity": 2,
+        "unit": "pot"
+      },
+      {
+        "name": "Pomme",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Couper la pomme.",
+      "Répartir dans les yaourts et mélanger."
+    ]
+  },
+  {
+    "id": "r-020",
+    "title": "Popcorn",
+    "category": "snack",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "",
+    "ingredients": [
+      {
+        "name": "Maïs",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Huile",
+        "quantity": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Chauffer l’huile dans une casserole.",
+      "Ajouter le maïs, couvrir et retirer du feu lorsque les éclatements ralentissent."
+    ]
+  }
+]

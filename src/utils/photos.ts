@@ -1,0 +1,3 @@
+import RNFS from 'react-native-fs';import {launchImageLibrary} from 'react-native-image-picker';import {newId} from './id';
+export async function keepPhoto(uri:string):Promise<string>{const folder=`${RNFS.DocumentDirectoryPath}/cooknote-photos`;await RNFS.mkdir(folder);const path=`${folder}/${newId()}.jpg`;await RNFS.copyFile(uri.startsWith('file://')?uri.slice(7):uri,path);return `file://${path}`;}
+export async function pickPhoto():Promise<string|null>{const r=await launchImageLibrary({mediaType:'photo',selectionLimit:1,quality:0.8});if(r.didCancel)return null;if(r.errorCode)throw new Error(r.errorMessage??r.errorCode);const uri=r.assets?.[0]?.uri;if(!uri)throw new Error('Image indisponible');return keepPhoto(uri);}

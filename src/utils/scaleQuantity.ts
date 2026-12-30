@@ -1,0 +1,1 @@
+export function scaleQuantity(quantity:number, original:number, target:number):number {if(original<=0||target<=0||!Number.isFinite(quantity)||quantity<=0)throw new Error('Quantité invalide');return Math.round(quantity*target/original*100)/100;}

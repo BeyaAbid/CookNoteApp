@@ -1,0 +1,1 @@
+const fs=require('fs');for(const d of ['mdpi','hdpi','xhdpi','xxhdpi','xxxhdpi']){const dir=`android/app/src/main/res/mipmap-${d}`;fs.mkdirSync(dir,{recursive:true});for(const name of ['ic_launcher','ic_launcher_round'])fs.copyFileSync(`assets/icons/${d}.png`,`${dir}/${name}.png`);}
